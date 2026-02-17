@@ -1,0 +1,14 @@
+{
+  "name": "year-form",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple birth year form using Tailwind CSS.",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css",
+    "watch:css": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
